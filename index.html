@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Osarumen Igbinovia — Embedded Systems Engineer</title>
+<meta name="description" content="Portfolio of Osarumen Igbinovia — Graduate Embedded Systems Engineer specialising in embedded C/C++, PCB/CAD design, and sensor-driven robotics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="sheet-bg" aria-hidden="true"></div>
+
+<header class="title-block">
+  <div class="tb-row tb-top">
+    <span class="tb-name">IGBINOVIA, OSARUMEN</span>
+    <span class="tb-doc">DOC&nbsp;NO. OI&#8209;PORTFOLIO&#8209;001</span>
+  </div>
+  <nav class="tb-nav" aria-label="Primary">
+    <a href="#summary">Summary</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="tb-row tb-bottom">
+    <span>SCALE: 1:1</span>
+    <span>SHEET 1 OF 5</span>
+    <span>REV: 2026.08</span>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-text">
+      <p class="eyebrow">// GRADUATE EMBEDDED SYSTEMS ENGINEER</p>
+      <h1>I make sensors,<br>firmware, and motors<br>agree with each other.</h1>
+      <p class="hero-sub">Embedded C/C++ &middot; PCB/CAD design &middot; IMU sensor fusion &middot; wireless embedded systems. Final&#8209;year BEng (Hons) Electromechanical Engineering, Coventry University. Based in London, UK.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View project log</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-diagram" role="img" aria-label="Schematic diagram of a robotic arm with a signal pulse animating from wrist sensor to shoulder motor, representing the sensor-to-actuator data path">
+      <svg viewBox="0 0 480 420" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <!-- graph ticks -->
+        <g class="ticks">
+          <line x1="0" y1="40" x2="480" y2="40"/>
+          <line x1="0" y1="380" x2="480" y2="380"/>
+        </g>
+
+        <!-- arm linkage -->
+        <g class="linkage">
+          <circle cx="120" cy="330" r="10" class="joint joint-base"/>
+          <line x1="120" y1="330" x2="200" y2="200" class="link"/>
+          <circle cx="200" cy="200" r="8" class="joint"/>
+          <line x1="200" y1="200" x2="300" y2="160" class="link"/>
+          <circle cx="300" cy="160" r="7" class="joint"/>
+          <line x1="300" y1="160" x2="380" y2="120" class="link"/>
+          <circle cx="380" cy="120" r="6" class="joint"/>
+          <line x1="380" y1="120" x2="420" y2="90" class="link link-thin"/>
+        </g>
+
+        <!-- callouts -->
+        <g class="callouts">
+          <line x1="120" y1="330" x2="70" y2="330" class="lead"/>
+          <text x="30" y="334" class="cal">MG996R</text>
+
+          <line x1="200" y1="200" x2="150" y2="170" class="lead"/>
+          <text x="60" y="166" class="cal">BNO055 — UPPER ARM</text>
+
+          <line x1="300" y1="160" x2="330" y2="110" class="lead"/>
+          <text x="290" y="100" class="cal">BNO055 — FOREARM</text>
+
+          <line x1="420" y1="90" x2="440" y2="50" class="lead"/>
+          <text x="330" y="42" class="cal">FLEX SENSOR — GRIP</text>
+        </g>
+
+        <!-- signal path + traveling pulse -->
+        <path id="signalPath" class="signal-path"
+          d="M420,90 L380,120 L300,160 L200,200 L120,330"/>
+        <circle r="5" class="pulse">
+          <animateMotion dur="3.2s" repeatCount="indefinite" rotate="auto">
+            <mpath href="#signalPath"/>
+          </animateMotion>
+        </circle>
+      </svg>
+      <p class="diagram-caption">FIG. 1 — GC&#8209;TORA gesture data path: IMU &amp; flex input → ESP&#8209;NOW link → servo actuation</p>
+    </div>
+  </section>
+
+  <!-- SUMMARY -->
+  <section class="sheet" id="summary">
+    <h2 class="sheet-title"><span class="sheet-no">SHEET 2</span> Summary</h2>
+    <div class="sheet-body">
+      <p>I build systems where sensing, firmware, and mechanics have to work as one loop — not three separate disciplines. I like problems that live at that boundary: a packet that goes missing between two microcontrollers, a joint angle that drifts because of the wrong rotation representation, a board that needs to be cheap enough to actually deploy.</p>
+      <p>My approach is practical rather than theoretical: cost&#8209;constrained, buildable designs, instrumented and debugged with real data rather than assumptions. I'm currently completing my final year at Coventry University and looking for graduate roles in embedded software, control, or robotics engineering.</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="sheet sheet-alt" id="skills">
+    <h2 class="sheet-title"><span class="sheet-no">SHEET 3</span> Skills — Bill of Materials</h2>
+    <div class="bom">
+      <div class="bom-group">
+        <h3>Firmware &amp; Embedded</h3>
+        <ul>
+          <li>Embedded C / C++</li>
+          <li>ESP32 (Arduino &amp; ESP&#8209;IDF)</li>
+          <li>STM32 fundamentals</li>
+          <li>I2C / SPI / UART</li>
+          <li>ESP&#8209;NOW wireless protocol</li>
+          <li>Real&#8209;time debugging &amp; instrumentation</li>
+        </ul>
+      </div>
+      <div class="bom-group">
+        <h3>Sensing &amp; Control</h3>
+        <ul>
+          <li>IMU sensor fusion (BNO055)</li>
+          <li>Quaternion &amp; Euler kinematics</li>
+          <li>Servo &amp; actuator control</li>
+          <li>Signal calibration &amp; noise handling</li>
+        </ul>
+      </div>
+      <div class="bom-group">
+        <h3>Hardware &amp; Design</h3>
+        <ul>
+          <li>PCB design &amp; CAD</li>
+          <li>Circuit debugging</li>
+          <li>Prototyping &amp; wiring</li>
+          <li>Component selection under cost constraints</li>
+        </ul>
+      </div>
+      <div class="bom-group">
+        <h3>Project &amp; Delivery</h3>
+        <ul>
+          <li>Technical documentation &amp; reporting</li>
+          <li>Gantt / WBS / RACI planning</li>
+          <li>Risk registers &amp; SWOT/PESTEL analysis</li>
+          <li>Literature review &amp; academic writing</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="sheet" id="projects">
+    <h2 class="sheet-title"><span class="sheet-no">SHEET 4</span> Project Log</h2>
+
+    <article class="project-feature">
+      <div class="project-tag">FEATURED — 603EN FINAL YEAR PROJECT</div>
+      <h3>GC&#8209;TORA — Gesture&#8209;Controlled Teleoperated Robotic Arm</h3>
+      <p class="project-lede">A low&#8209;cost, IMU&#8209;based robotic arm that mirrors a human operator's arm movements in real time, built around dual ESP32 microcontrollers communicating over ESP&#8209;NOW.</p>
+
+      <div class="project-grid">
+        <div class="project-col">
+          <h4>System</h4>
+          <p>Three BNO055 IMUs (upper arm, forearm, hand) plus a flex sensor for grip, streamed wirelessly to a receiver ESP32 driving six MG996R servos. Originally scoped as an STM32 + ESP32 + PCA9685 split; revised mid&#8209;project to a direct dual&#8209;ESP32 architecture for reliability and cost.</p>
+        </div>
+        <div class="project-col">
+          <h4>Problem it solved</h4>
+          <p>Diagnosed an ~80% ESP&#8209;NOW packet failure rate traced to a blocking <code>delay(500)</code> inside the receive callback. Fixed by moving servo writes and logging out of the callback and into the main loop via a non&#8209;blocking packet flag — restoring reliable real&#8209;time control.</p>
+        </div>
+        <div class="project-col">
+          <h4>Design decision</h4>
+          <p>Switched joint tracking from Euler angles to relative quaternions between adjacent IMU pairs after identifying that one Euler axis becomes numerically unsafe near the elbow's flexion range — avoiding gimbal lock in the operating range that matters.</p>
+        </div>
+      </div>
+
+      <p class="project-note">Currently documenting a further limitation: the IMU's reference frame can shift slightly between power cycles, addressed with a startup calibration step and quaternion sign normalisation.</p>
+
+      <div class="project-links">
+        <a class="link-tag" href="#" data-placeholder="github">Code repository →</a>
+        <a class="link-tag" href="#" data-placeholder="demo">Demo video →</a>
+      </div>
+    </article>
+
+    <article class="project-minor">
+      <div class="project-tag">602EN — PROJECT MANAGEMENT &amp; OPERATIONS</div>
+      <h3>Project Management Portfolio — Teleoperated Robotic Arm (framed around Shadow Robot Company)</h3>
+      <p>Full project management deliverable for the same robotic arm concept: work breakdown structure, RACI matrix, Gantt and critical path schedule, risk register, SWOT/PESTEL analysis, and a 2,500&#8209;word thematic literature review spanning IMU sensor fusion, kinematic modelling, teleoperation/HRI, wireless communication, and gaps in existing systems.</p>
+    </article>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sheet sheet-alt" id="contact">
+    <h2 class="sheet-title"><span class="sheet-no">SHEET 5</span> Contact</h2>
+    <div class="contact-block">
+      <p>Open to graduate roles in embedded software, control, and robotics engineering — London &amp; UK&#8209;wide.</p>
+      <ul class="contact-list">
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/osarumen-igbinovia-7ab9732a9/" target="_blank" rel="noopener">linkedin.com/in/osarumen&#8209;igbinovia</a></li>
+        <li><span>Email</span><a href="#" data-placeholder="email">add your email address</a></li>
+        <li><span>GitHub</span><a href="#" data-placeholder="github-profile">add your GitHub username</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="title-block title-block-footer">
+  <div class="tb-row">
+    <span>DRAWN BY: O. IGBINOVIA</span>
+    <span>LONDON, UK</span>
+    <span>SHEET 5 OF 5 — END</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

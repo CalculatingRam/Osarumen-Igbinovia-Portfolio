@@ -1,8 +1,6 @@
 # Osarumen Igbinovia — Portfolio
 
-A static portfolio site, styled as an engineering drawing set (title block, sheet
-numbering, schematic hero diagram of the GC-TORA robotic arm's sensor-to-actuator
-data path).
+Portfolio of the GC-TORA robotic arm's sensor-to-actuator.
 
 ## Files
 - `index.html` — all content
